@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>The Gentlemen's Club | Luxe Barbershop in Amsterdam</title>
+  <meta name="description" content="The Gentlemen's Club is een luxe barbershop in Amsterdam. Klassiek knippen, baardverzorging en de traditionele hot towel scheerbeurt. Maak eenvoudig een afspraak.">
+  <meta name="theme-color" content="#0a0908">
+  <meta property="og:title" content="The Gentlemen's Club | Luxe Barbershop">
+  <meta property="og:description" content="Klassiek vakmanschap in een luxe setting. Maak een afspraak.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%230a0908'/%3E%3Crect x='6' y='6' width='88' height='88' rx='14' fill='none' stroke='%23c8a45c' stroke-width='3'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%23c8a45c' font-family='Georgia,serif'%3EG%3C/text%3E%3C/svg%3E">
+
+  <!-- Lettertypen -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Naar hoofdinhoud</a>
+
+  <!-- ===== NAVIGATIEBALK ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo" aria-label="The Gentlemen's Club - naar boven">
+        <span class="logo-mark">G</span>
+        <span class="logo-text">The Gentlemen's <em>Club</em></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Hoofdmenu">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#prijzen" class="nav-link">Prijzen</a></li>
+          <li><a href="#galerij" class="nav-link">Galerij</a></li>
+          <li><a href="#over-ons" class="nav-link">Over ons</a></li>
+          <li><a href="#bezoek" class="nav-link">Openingstijden</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li class="nav-cta-item"><button type="button" class="btn btn-primary btn-sm open-booking">Afspraak maken</button></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="hamburger" id="hamburger" aria-label="Menu openen" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero-media" id="heroMedia">
+        <img src="images/hero.jpg" alt="Een barber aan het werk bij The Gentlemen's Club" width="1920" height="1080" fetchpriority="high" onerror="this.remove()">
+      </div>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">Sinds 2009 &middot; Amsterdam</p>
+          <h1>Stijl is een <em>kunst</em>.<br>Wij zijn de meesters.</h1>
+          <p class="hero-text">Ervaar de ultieme verzorging in een sfeer van klassieke elegantie en echt vakmanschap.</p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary open-booking">Maak een afspraak</button>
+            <a href="#prijzen" class="btn btn-ghost">Bekijk prijzen</a>
+          </div>
+        </div>
+      </div>
+
+      <a href="#prijzen" class="scroll-hint" aria-label="Scroll naar beneden"><span></span></a>
+    </section>
+
+    <!-- ===== VERTROUWENSBALK ===== -->
+    <section class="trust" aria-label="Waarom The Gentlemen's Club">
+      <div class="container trust-grid">
+        <div class="trust-item"><strong>4,9<small>/5</small></strong><span>Gemiddelde beoordeling</span></div>
+        <div class="trust-item"><strong>15+</strong><span>Jaar vakmanschap</span></div>
+        <div class="trust-item"><strong>100%</strong><span>Premium producten</span></div>
+        <div class="trust-item"><strong>Gratis</strong><span>Espresso of whisky</span></div>
+      </div>
+    </section>
+
+    <!-- ===== PRIJSLIJST ===== -->
+    <section class="section" id="prijzen">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Onze behandelingen</p>
+          <h2>Prijslijst</h2>
+          <p class="section-intro">Heldere prijzen, zonder verrassingen. Elke behandeling begint met een persoonlijk adviesgesprek.</p>
+        </div>
+
+        <div class="price-grid">
+          <article class="price-card reveal">
+            <span class="card-num">01</span>
+            <h3>Klassiek Knippen</h3>
+            <p>Een precisieknipbeurt met schaar en tondeuse, inclusief wassen en styling.</p>
+            <div class="price-row">
+              <span class="price">&euro;35</span>
+              <span class="duration">45 min</span>
+            </div>
+            <button type="button" class="btn btn-outline btn-block open-booking" data-treatment="Klassiek Knippen">Boek nu</button>
+          </article>
+
+          <article class="price-card reveal">
+            <span class="card-num">02</span>
+            <h3>Baard Trimmen</h3>
+            <p>Vormgeven en trimmen van je baard met warme handdoek en verzorgende baardolie.</p>
+            <div class="price-row">
+              <span class="price">&euro;25</span>
+              <span class="duration">30 min</span>
+            </div>
+            <button type="button" class="btn btn-outline btn-block open-booking" data-treatment="Baard Trimmen">Boek nu</button>
+          </article>
+
+          <article class="price-card reveal">
+            <span class="card-num">03</span>
+            <h3>Hot Towel Scheerbeurt</h3>
+            <p>De traditionele scheerbeurt met open scheermes, hete handdoeken en aftershave.</p>
+            <div class="price-row">
+              <span class="price">&euro;40</span>
+              <span class="duration">40 min</span>
+            </div>
+            <button type="button" class="btn btn-outline btn-block open-booking" data-treatment="Hot Towel Scheerbeurt">Boek nu</button>
+          </article>
+
+          <article class="price-card featured reveal">
+            <span class="badge">Meest gekozen</span>
+            <span class="card-num">04</span>
+            <h3>The Gentlemen's Deluxe</h3>
+            <p>Knippen, baard, scheerbeurt en gezichtsmassage. De complete luxe ervaring.</p>
+            <div class="price-row">
+              <span class="price">&euro;85</span>
+              <span class="duration">90 min</span>
+            </div>
+            <button type="button" class="btn btn-primary btn-block open-booking" data-treatment="The Gentlemen's Deluxe">Boek nu</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOTOGALERIJ ===== -->
+    <section class="section section-alt" id="galerij">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Ons vakwerk</p>
+          <h2>Galerij</h2>
+          <p class="section-intro">Een kijkje in onze zaak en het resultaat van onze meesterbarbers.</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Vergroot foto: Klassieke knipbeurt">
+            <img src="images/gallery-1.jpg" alt="Klassieke knipbeurt in de leren stoel" width="800" height="1000" loading="lazy" onerror="this.remove()">
+            <figcaption>Klassieke knipbeurt</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Vergroot foto: Baardstyling">
+            <img src="images/gallery-2.jpg" alt="Een verzorgde baard na een trimbeurt" width="800" height="600" loading="lazy" onerror="this.remove()">
+            <figcaption>Baardstyling</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Vergroot foto: De scheerbeurt">
+            <img src="images/gallery-3.jpg" alt="Traditionele scheerbeurt met open scheermes" width="800" height="600" loading="lazy" onerror="this.remove()">
+            <figcaption>De scheerbeurt</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Vergroot foto: Ons interieur">
+            <img src="images/gallery-4.jpg" alt="Het luxe interieur van de barbershop" width="1200" height="600" loading="lazy" onerror="this.remove()">
+            <figcaption>Ons interieur</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Vergroot foto: Premium producten">
+            <img src="images/gallery-5.jpg" alt="Premium verzorgingsproducten op een plank" width="800" height="600" loading="lazy" onerror="this.remove()">
+            <figcaption>Premium producten</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Vergroot foto: Het resultaat">
+            <img src="images/gallery-6.jpg" alt="Een tevreden klant met een verzorgde look" width="1200" height="600" loading="lazy" onerror="this.remove()">
+            <figcaption>Het resultaat</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== OVER ONS ===== -->
+    <section class="section" id="over-ons">
+      <div class="container about">
+        <figure class="about-image reveal">
+          <img src="images/about.jpg" alt="De oprichter van The Gentlemen's Club in de zaak" width="800" height="1000" loading="lazy" onerror="this.remove()">
+        </figure>
+
+        <div class="about-text reveal">
+          <p class="eyebrow">Ons verhaal</p>
+          <h2>Over The Gentlemen's Club</h2>
+          <p class="lead">In 2009 begonnen we met één doel: de traditionele barbershop terugbrengen in zijn meest luxe vorm.</p>
+          <p>Bij ons draait alles om vakmanschap, aandacht en rust. Onze barbers combineren klassieke technieken met moderne trends. Onder het genot van een whisky of espresso neem je plaats in de leren stoel en laat je jezelf verwennen.</p>
+
+          <div class="stats">
+            <div><strong class="count" data-target="15" data-suffix="+">15+</strong><span>Jaar ervaring</span></div>
+            <div><strong class="count" data-target="8" data-suffix="">8</strong><span>Meesterbarbers</span></div>
+            <div><strong class="count" data-target="10" data-suffix="k+">10k+</strong><span>Tevreden klanten</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="section section-alt" id="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Wat klanten zeggen</p>
+          <h2>Ervaringen</h2>
+        </div>
+
+        <div class="review-grid">
+          <blockquote class="review-card reveal">
+            <div class="stars" aria-label="5 van 5 sterren">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>Beste knipbeurt die ik ooit heb gehad. De aandacht voor detail en de rustige sfeer maken het elke keer een feestje.</p>
+            <footer><strong>Thomas V.</strong><span>Klant sinds 2018</span></footer>
+          </blockquote>
+          <blockquote class="review-card reveal">
+            <div class="stars" aria-label="5 van 5 sterren">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>De hot towel scheerbeurt is pure luxe. Je loopt er een stuk zelfverzekerder uit dan je binnenkwam.</p>
+            <footer><strong>Daan K.</strong><span>Klant sinds 2020</span></footer>
+          </blockquote>
+          <blockquote class="review-card reveal">
+            <div class="stars" aria-label="5 van 5 sterren">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>Professioneel, gastvrij en een prachtig interieur. Mijn baard heeft nog nooit zo goed gezeten.</p>
+            <footer><strong>Sander B.</strong><span>Klant sinds 2022</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== OPENINGSTIJDEN ===== -->
+    <section class="section" id="bezoek">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Kom langs</p>
+          <h2>Openingstijden</h2>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-box reveal">
+            <div class="visit-head">
+              <h3>Wanneer zijn we open?</h3>
+              <p class="status" id="openStatus"><span class="status-dot"></span><span class="status-text">Even laden...</span></p>
+            </div>
+            <table class="hours-table">
+              <tbody>
+                <tr class="closed" data-day="1" data-open="" data-close=""><td>Maandag</td><td>Gesloten</td></tr>
+                <tr data-day="2" data-open="09:00" data-close="19:00"><td>Dinsdag</td><td>09:00 - 19:00</td></tr>
+                <tr data-day="3" data-open="09:00" data-close="19:00"><td>Woensdag</td><td>09:00 - 19:00</td></tr>
+                <tr data-day="4" data-open="09:00" data-close="21:00"><td>Donderdag</td><td>09:00 - 21:00</td></tr>
+                <tr data-day="5" data-open="09:00" data-close="19:00"><td>Vrijdag</td><td>09:00 - 19:00</td></tr>
+                <tr data-day="6" data-open="09:00" data-close="17:00"><td>Zaterdag</td><td>09:00 - 17:00</td></tr>
+                <tr class="closed" data-day="0" data-open="" data-close=""><td>Zondag</td><td>Gesloten</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="visit-box visit-perks reveal">
+            <h3>De Gentlemen's ervaring</h3>
+            <ul class="perk-list">
+              <li>Een persoonlijk adviesgesprek vooraf</li>
+              <li>Gratis espresso, thee of een glas whisky</li>
+              <li>Warme handdoeken en premium producten</li>
+              <li>Rustige sfeer, geen wachtrijen dankzij afspraken</li>
+            </ul>
+            <button type="button" class="btn btn-primary open-booking">Maak een afspraak</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section section-alt contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Neem contact op</p>
+          <h2>Contactgegevens</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <span class="contact-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            </span>
+            <h3>Adres</h3>
+            <p>Herengracht 123<br>1015 BG Amsterdam</p>
+          </div>
+          <div class="contact-card reveal">
+            <span class="contact-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+            </span>
+            <h3>Telefoon</h3>
+            <p><a href="tel:+31201234567">+31 20 123 4567</a></p>
+          </div>
+          <div class="contact-card reveal">
+            <span class="contact-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </span>
+            <h3>E-mail</h3>
+            <p><a href="mailto:info@thegentlemensclub.nl">info@thegentlemensclub.nl</a></p>
+          </div>
+        </div>
+
+        <div class="cta-band reveal">
+          <h2>Klaar voor een nieuwe look?</h2>
+          <p>Reserveer je plek in de leren stoel en laat je verwennen door onze meesterbarbers.</p>
+          <button type="button" class="btn btn-primary open-booking">Maak een afspraak</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-logo">The Gentlemen's <em>Club</em></p>
+        <p>Luxe barbershop in het hart van Amsterdam. Klassiek vakmanschap voor de moderne heer.</p>
+      </div>
+      <div>
+        <h4>Navigatie</h4>
+        <ul>
+          <li><a href="#prijzen">Prijzen</a></li>
+          <li><a href="#galerij">Galerij</a></li>
+          <li><a href="#over-ons">Over ons</a></li>
+          <li><a href="#bezoek">Openingstijden</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Herengracht 123</li>
+          <li>1015 BG Amsterdam</li>
+          <li><a href="tel:+31201234567">+31 20 123 4567</a></li>
+          <li><a href="mailto:info@thegentlemensclub.nl">info@thegentlemensclub.nl</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Openingstijden</h4>
+        <ul>
+          <li>Di - Vr: 09:00 - 19:00</li>
+          <li>Donderdag tot 21:00</li>
+          <li>Zaterdag: 09:00 - 17:00</li>
+          <li>Ma &amp; Zo: gesloten</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> The Gentlemen's Club. Dit is een fictieve website voor oefendoeleinden.</p>
+    </div>
+  </footer>
+
+  <!-- ===== VASTE ONDERBALK (alleen mobiel) ===== -->
+  <div class="mobile-bar" id="mobileBar">
+    <a href="tel:+31201234567" class="btn btn-ghost">Bel ons</a>
+    <button type="button" class="btn btn-primary open-booking">Afspraak maken</button>
+  </div>
+
+  <!-- ===== AFSPRAAK-POPUP ===== -->
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="closeModal" aria-label="Sluiten">&times;</button>
+      <p class="eyebrow">Reserveren</p>
+      <h3 id="modalTitle">Maak een afspraak</h3>
+      <p class="modal-sub">Vul je gegevens in en wij bevestigen je afspraak.</p>
+
+      <form id="bookingForm">
+        <label for="name">Naam</label>
+        <input type="text" id="name" name="name" required autocomplete="name" placeholder="Je volledige naam">
+
+        <label for="treatment">Behandeling</label>
+        <select id="treatment" name="treatment" required>
+          <option value="">Kies een behandeling</option>
+          <option>Klassiek Knippen</option>
+          <option>Baard Trimmen</option>
+          <option>Hot Towel Scheerbeurt</option>
+          <option>The Gentlemen's Deluxe</option>
+        </select>
+
+        <div class="form-row">
+          <div>
+            <label for="date">Datum</label>
+            <input type="date" id="date" name="date" required>
+          </div>
+          <div>
+            <label for="time">Tijd</label>
+            <input type="time" id="time" name="time" min="09:00" max="19:00" step="900" required>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Bevestig afspraak</button>
+      </form>
+
+      <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <!-- ===== LIGHTBOX (foto vergroten) ===== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Sluiten">&times;</button>
+    <figure>
+      <img id="lightboxImg" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
